@@ -1,6 +1,8 @@
 # Ecumenical Logic
 
-Ecumenical systems let classical and intuitionistic logic coexist in one language. In Dag Prawitz's natural deduction system of 2015, the two logics share some connectives (conjunction, negation, the absurd and the universal quantifier) and keep their own versions of others (disjunction, implication, the existential quantifier). This repository collects the work on ecumenical logics I have done with Luiz Carlos Pereira and Elaine Pimentel, my drafts on the subject, and the papers that started it. It used to be a folder of the [DialecticaCategories](https://github.com/vcvpaiva/DialecticaCategories) repository.
+Ecumenical systems let classical and intuitionistic logic coexist in one language. In Dag Prawitz's natural deduction system of 2015, the two logics share some connectives (conjunction, negation, the absurd and the universal quantifier) and keep their own versions of others (disjunction, implication, the existential quantifier). 
+
+This repository collects work on ecumenical logics I have done with Luiz Carlos Pereira and Elaine Pimentel, my drafts on the subject, and the papers that started it. It used to be a folder of the [DialecticaCategories](https://github.com/vcvpaiva/DialecticaCategories) repository.
 
 ## Papers
 
