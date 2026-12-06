@@ -31,7 +31,7 @@ Comments very welcome.
 ## Talks
 
 * [Negation in the Ecumenical System](https://www.slideshare.net/slideshow/negation-in-the-ecumenical-system/250864424), Valeria de Paiva, Brasil–Colombia meeting, December 2021.
-* [Classical and constructive logics together: Ecumenical systems](https://www.youtube.com/watch?v=M1yFhKKDrpI), Valeria de Paiva, Berkeley Seminar (video).
+* [Classical and constructive logics together: Ecumenical systems](https://www.youtube.com/watch?v=M1yFhKKDrpI), Valeria de Paiva, Topos Institute, Berkeley Seminar (video), 202x.
 
 ## The initial inspirations
 
